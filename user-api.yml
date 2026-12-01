@@ -20,8 +20,8 @@ spring:
   mail:
     host: smtp.gmail.com
     port: 587
-    username: ashokit.classes@gmail.com
-    password: sddf kmog gyjd jtsb
+    username: kambamsindhu2001@gmail.com
+    password: kfkj skge ibaw rcys
     properties:
       mail:
         smtp:
